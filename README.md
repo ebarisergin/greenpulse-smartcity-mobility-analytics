@@ -43,10 +43,16 @@ The dashboard design features **3 main pages** tailored to support decision-maki
 ### 1. Executive Overview
 A macro-level dashboard tracking the company's overall financial and sustainability performance, revenue trends, and subscription model distributions.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/65ff9f97-d215-430b-8356-4576d81b9d98"  width="800" alt="Dashboard Overview">
+</p>
 
 ### 2. Fleet & Station Performance
 An operational dashboard monitoring vehicle availability rates, stations requiring urgent maintenance/recharging, and location-based demand intensity.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c87f8db6-6a95-49eb-b9a2-93b434995835" width="800" alt="Dashboard Overview">
+</p>
 
 ### 3. Customer & Trip Insights
 An analytical panel examining the riding behaviors of different user segments (Students, Monthly Pass holders, etc.), average trip durations, and the direct impact of weather conditions (Rain, Snow, Clear Sky) on daily demand.
